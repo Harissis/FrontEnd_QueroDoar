@@ -83,6 +83,7 @@ mvn spring-boot:run
 ## 🧠 Estrutura do projeto (backend)
 
 📦 src/main/java/com/projetodoacao/querodoar
+
  ┣ 📂 Controllers      
  ┣ 📂 Service            
  ┣ 📂 Repository       
