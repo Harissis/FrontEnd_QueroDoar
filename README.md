@@ -68,8 +68,8 @@ spring.datasource.password=123456
 spring.jpa.hibernate.ddl-auto=update
 
 **Configuração da secret**
-api.security.token.secret=minha_chave_super_secreta
 
+api.security.token.secret=minha_chave_super_secreta
 
 Você pode usar qualquer banco relacional de sua preferência,
 desde que ajuste a URL e o driver adequadamente.
