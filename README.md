@@ -104,3 +104,6 @@ Parte	Repositório	Descrição
 
 Desenvolvido por Rafael Alves Harissis
 
+**💼 LinkedIn** https://www.linkedin.com/in/rafaelharissis
+
+**🐙 GitHub** https://github.com/Harissis
