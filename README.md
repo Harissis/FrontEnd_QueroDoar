@@ -3,7 +3,6 @@
 
 O Quero Doar! é um sistema criado para ajudar pessoas em situação de vulnerabilidade por meio da solidariedade.
 Ele conecta doadores, pontos de coleta e beneficiários, tornando o processo de doação simples, rápido e eficiente.
-
 O backend foi desenvolvido em Spring Boot, com autenticação JWT e banco de dados MySQL, garantindo segurança e escalabilidade.
 
 
@@ -18,10 +17,15 @@ O backend foi desenvolvido em Spring Boot, com autenticação JWT e banco de dad
 🧩 Funcionalidades principais
 
 ✅ Cadastro e login de usuários
+
 ✅ Autenticação com JWT
+
 ✅ Registro de doações vinculadas ao usuário logado
+
 ✅ Painel administrativo: listar, editar e excluir doações
+
 ✅ Busca de doações por CPF do doador
+
 ✅ Controle de acesso por roles (USER / ADMIN)
 
 
