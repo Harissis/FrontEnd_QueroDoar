@@ -3,6 +3,7 @@
 
 O Quero Doar! é um sistema criado para ajudar pessoas em situação de vulnerabilidade por meio da solidariedade.
 Ele conecta doadores, pontos de coleta e beneficiários, tornando o processo de doação simples, rápido e eficiente.
+
 O backend foi desenvolvido em Spring Boot, com autenticação JWT e banco de dados MySQL, garantindo segurança e escalabilidade.
 
 
@@ -14,7 +15,8 @@ O backend foi desenvolvido em Spring Boot, com autenticação JWT e banco de dad
 | **Ferramentas**    | Postman, Insomnia, Maven                  |
 
 
-🧩 Funcionalidades principais
+## 🧩 Funcionalidades principais
+
 
 ✅ Cadastro e login de usuários
 
@@ -29,7 +31,7 @@ O backend foi desenvolvido em Spring Boot, com autenticação JWT e banco de dad
 ✅ Controle de acesso por roles (USER / ADMIN)
 
 
-🔐 Autenticação e segurança
+## 🔐 Autenticação e segurança
 
 O sistema utiliza JWT (JSON Web Token) para autenticação sem estado.
 
@@ -44,7 +46,7 @@ Usuários com ROLE_ADMIN têm acesso total à gestão de doações.
 
 
 
-⚙️ Como rodar o projeto localmente
+## ⚙️ Como rodar o projeto localmente
 
 1️⃣ Clone o repositório ou baixe
 git clone https://github.com/Harissis/QueroDoar.git
@@ -52,11 +54,15 @@ git clone https://github.com/Harissis/QueroDoar.git
 2️⃣ Configure o banco de dados
 
 Crie um banco de dados MySQL local e ajuste seu arquivo
+
 src/main/resources/application.properties com suas credenciais:
 
 spring.datasource.url=jdbc:mysql://localhost:3306/querodoar
+
 spring.datasource.username=root
+
 spring.datasource.password=123456
+
 spring.jpa.hibernate.ddl-auto=update
 
 # Configuração do JWT
@@ -72,7 +78,7 @@ Rode o servidor backend com Maven:
 
 mvn spring-boot:run
 
-🧠 Estrutura do projeto (backend)
+## 🧠 Estrutura do projeto (backend)
 
 📦 src/main/java/com/projetodoacao/querodoar
  ┣ 📂 Controllers      
@@ -82,14 +88,17 @@ mvn spring-boot:run
  ┗ 📂 Model   
 
 
-💻 Repositórios
+## 💻 Repositórios
 
 Parte	Repositório	Descrição
+
 🧩 Backend	github.com/Harissis/QueroDoar
+
 	API REST com Spring Boot
+	
 ⚛️ Frontend	(em desenvolvimento)	Interface React conectada ao backend
  
-👨‍💻 Autor
+## 👨‍💻 Autor
 
 Desenvolvido por Rafael Alves Harissis
 
