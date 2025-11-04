@@ -7,7 +7,8 @@ Ele conecta doadores, pontos de coleta e beneficiários, tornando o processo de 
 O backend foi desenvolvido em Spring Boot, com autenticação JWT e banco de dados MySQL, garantindo segurança e escalabilidade.
 
 
-🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
+
 | Categoria          | Tecnologias                               |
 | ------------------ | ----------------------------------------- |
 | **Backend**        | Spring Boot, Spring Security, JWT, Lombok |
@@ -49,6 +50,7 @@ Usuários com ROLE_ADMIN têm acesso total à gestão de doações.
 ## ⚙️ Como rodar o projeto localmente
 
 1️⃣ Clone o repositório ou baixe
+
 git clone https://github.com/Harissis/QueroDoar.git
 
 2️⃣ Configure o banco de dados
@@ -65,7 +67,7 @@ spring.datasource.password=123456
 
 spring.jpa.hibernate.ddl-auto=update
 
-# Configuração do JWT
+Configuração do JWT
 api.security.token.secret=minha_chave_super_secreta
 
 
