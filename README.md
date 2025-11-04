@@ -67,7 +67,7 @@ spring.datasource.password=123456
 
 spring.jpa.hibernate.ddl-auto=update
 
-**Configuração do JWT**
+**Configuração da secret**
 api.security.token.secret=minha_chave_super_secreta
 
 
