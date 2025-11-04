@@ -49,11 +49,11 @@ Usuários com ROLE_ADMIN têm acesso total à gestão de doações.
 
 ## ⚙️ Como rodar o projeto localmente
 
-1️⃣ Clone o repositório ou baixe
+**1️⃣ Clone o repositório ou baixe**
 
 git clone https://github.com/Harissis/QueroDoar.git
 
-2️⃣ Configure o banco de dados
+**2️⃣ Configure o banco de dados**
 
 Crie um banco de dados MySQL local e ajuste seu arquivo
 
@@ -67,14 +67,14 @@ spring.datasource.password=123456
 
 spring.jpa.hibernate.ddl-auto=update
 
-Configuração do JWT
+**Configuração do JWT**
 api.security.token.secret=minha_chave_super_secreta
 
 
 Você pode usar qualquer banco relacional de sua preferência,
 desde que ajuste a URL e o driver adequadamente.
 
-3️⃣ Execute o projeto
+**3️⃣ Execute o projeto**
 
 Rode o servidor backend com Maven:
 
