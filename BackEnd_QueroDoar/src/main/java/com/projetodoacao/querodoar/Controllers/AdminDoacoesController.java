@@ -1,5 +1,6 @@
 package com.projetodoacao.querodoar.Controllers;
 
+import com.projetodoacao.querodoar.Dto.DoacaoResponse;
 import com.projetodoacao.querodoar.Model.Doacao;
 import com.projetodoacao.querodoar.Repository.DoacaoRepository;
 import com.projetodoacao.querodoar.Repository.UserRepository;
@@ -11,8 +12,8 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/admin/doacoes")
-@PreAuthorize("hasRole('ADMIN')") // 🔐 garante que apenas admins acessem
+@RequestMapping("/admin/doacao")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminDoacoesController {
 
     @Autowired
@@ -21,26 +22,54 @@ public class AdminDoacoesController {
     @Autowired
     private UserRepository userRepository;
 
-    // 🔹 1. Listar todas as doações
+
     @GetMapping
-    public ResponseEntity<List<Doacao>> listarTodas() {
-        return ResponseEntity.ok(doacaoRepository.findAll());
+    public ResponseEntity<List<DoacaoResponse>> listarTodas() {
+
+        var lista = doacaoRepository.findAll()
+                .stream()
+                .map(d -> new DoacaoResponse(
+                        d.getId(),
+                        d.getItem(),
+                        d.getQuantidade(),
+                        d.getDescricao(),
+                        d.getUsuario().getCpfCnpj(),
+                        d.getUsuario().getNomeCompleto()
+                ))
+                .toList();
+
+        return ResponseEntity.ok(lista);
     }
 
-    // 🔹 2. Buscar doações por CPF
+
     @GetMapping("/buscar/{cpf}")
-    public ResponseEntity<List<Doacao>> buscarPorCpf(@PathVariable String cpf) {
+    public ResponseEntity<List<DoacaoResponse>> buscarPorCpf(@PathVariable String cpf) {
+
         var user = userRepository.findByCpfCnpj(cpf);
+
         if (user == null) {
             return ResponseEntity.notFound().build();
         }
-        var doacoes = doacaoRepository.findByUsuario(user);
-        return ResponseEntity.ok(doacoes);
+
+        var lista = doacaoRepository.findByUsuario(user)
+                .stream()
+                .map(d -> new DoacaoResponse(
+                        d.getId(),
+                        d.getItem(),
+                        d.getQuantidade(),
+                        d.getDescricao(),
+                        d.getUsuario().getCpfCnpj(),
+                        d.getUsuario().getNomeCompleto()
+                ))
+                .toList();
+
+        return ResponseEntity.ok(lista);
     }
 
-    // 🔹 3. Atualizar (editar) uma doação
+
     @PutMapping("/{id}")
     public ResponseEntity<?> atualizarDoacao(@PathVariable Long id, @RequestBody Doacao novaDoacao) {
+
         return doacaoRepository.findById(id)
                 .map(doacao -> {
                     doacao.setDescricao(novaDoacao.getDescricao());
@@ -52,13 +81,16 @@ public class AdminDoacoesController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    // 🔹 4. Deletar uma doação
+
     @DeleteMapping("/{id}")
     public ResponseEntity<?> deletarDoacao(@PathVariable Long id) {
+
         if (!doacaoRepository.existsById(id)) {
             return ResponseEntity.notFound().build();
         }
+
         doacaoRepository.deleteById(id);
+
         return ResponseEntity.ok("Doação deletada com sucesso!");
     }
 }
