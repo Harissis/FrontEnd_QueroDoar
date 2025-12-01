@@ -1,6 +1,5 @@
 # QueroDoar
-# Obs: 
-A pasta 'TELAS TEMPORAIAS' possui telas em desenvolvimento . implementação do back-end nos próximos dias.
+# Obs: A pasta 'TELAS TEMPORAIAS' possui telas em desenvolvimento . implementação do back-end nos próximos dias.
 
 ✨ Sobre o aplicativo
 
