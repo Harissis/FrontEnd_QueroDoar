@@ -1,4 +1,7 @@
 # QueroDoar
+# Obs: 
+A pasta 'TELAS TEMPORAIAS' possui telas em desenvolvimento . implementação do back-end nos próximos dias.
+
 ✨ Sobre o aplicativo
 
 O Quero Doar! é um sistema criado para ajudar pessoas em situação de vulnerabilidade por meio da solidariedade.
